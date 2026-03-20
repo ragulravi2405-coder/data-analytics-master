@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DataCraft Academy — Learn Data Analytics</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+<!-- ── CURSOR ── -->
+<div class="cursor" id="cursor"></div>
+
+<!-- ── NAVBAR ── -->
+<nav class="navbar" id="navbar">
+  <div class="nav-logo">DataCraft<span>.</span></div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#hero" class="nav-link active" data-section="hero">Home</a></li>
+    <li><a href="#about" class="nav-link" data-section="about">What is DA?</a></li>
+    <li><a href="#roadmap" class="nav-link" data-section="roadmap">Roadmap</a></li>
+    <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+    <li><a href="#tutorials" class="nav-link" data-section="tutorials">Tutorials</a></li>
+    <li><a href="#tools" class="nav-link" data-section="tools">Tools</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ── HERO ── -->
+<section class="hero" id="hero">
+  <div class="hero-bg-grid"></div>
+  <div class="hero-orbs">
+    <div class="orb orb1"></div>
+    <div class="orb orb2"></div>
+    <div class="orb orb3"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-badge"><span class="badge-dot"></span>Complete Learning Platform</div>
+    <h1 class="hero-title">
+      Master<br/>
+      <span class="gradient-text">Data Analytics</span><br/>
+      From Zero
+    </h1>
+    <p class="hero-sub">Roadmaps · Tutorials · Tools · Projects — everything in one place to launch your DA career.</p>
+    <div class="hero-cta">
+      <a href="#roadmap" class="btn-primary">Start Learning</a>
+      <a href="#tutorials" class="btn-ghost">View Tutorials</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num" data-target="7">0</span><span class="stat-label">Core Skills</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num" data-target="50">0</span><span>+</span><span class="stat-label">Tutorials</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num" data-target="5">0</span><span class="stat-label">Tools Covered</span></div>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="dashboard-mock">
+      <div class="mock-header">
+        <div class="mock-dots"><span></span><span></span><span></span></div>
+        <span class="mock-title">Analytics Dashboard</span>
+      </div>
+      <div class="mock-body">
+        <div class="mock-chart" id="mockChart"></div>
+        <div class="mock-metrics">
+          <div class="mock-metric"><div class="mm-val">94.2%</div><div class="mm-lbl">Accuracy</div></div>
+          <div class="mock-metric"><div class="mm-val">1.2M</div><div class="mm-lbl">Rows</div></div>
+          <div class="mock-metric"><div class="mm-val">↑18%</div><div class="mm-lbl">Growth</div></div>
+        </div>
+        <div class="mock-bars" id="mockBars"></div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-hint">
+    <span>Scroll to explore</span>
+    <div class="scroll-arrow"></div>
+  </div>
+</section>
+
+<!-- ── WHAT IS DATA ANALYTICS ── -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-label">Chapter 01</div>
+    <h2 class="section-title">What is Data Analytics?</h2>
+    <p class="section-desc">Data Analytics is the science of examining raw data to draw conclusions and make better decisions. It bridges raw numbers and strategic insights.</p>
+
+    <div class="about-grid">
+      <div class="about-card" data-aos>
+        <div class="ac-icon">📊</div>
+        <h3>Descriptive</h3>
+        <p>Answers <em>"What happened?"</em> — Summarises historical data using stats, charts, and reports to understand past performance.</p>
+      </div>
+      <div class="about-card" data-aos>
+        <div class="ac-icon">🔍</div>
+        <h3>Diagnostic</h3>
+        <p>Answers <em>"Why did it happen?"</em> — Drills down into data to find root causes using drill-down, correlations, and filters.</p>
+      </div>
+      <div class="about-card" data-aos>
+        <div class="ac-icon">🔮</div>
+        <h3>Predictive</h3>
+        <p>Answers <em>"What will happen?"</em> — Uses ML models, regression, and forecasting to predict future outcomes.</p>
+      </div>
+      <div class="about-card" data-aos>
+        <div class="ac-icon">⚡</div>
+        <h3>Prescriptive</h3>
+        <p>Answers <em>"What should we do?"</em> — Recommends actions using optimization and decision models.</p>
+      </div>
+    </div>
+
+    <div class="da-process">
+      <h3 class="sub-heading">The Data Analytics Process</h3>
+      <div class="process-steps">
+        <div class="process-step" data-step="1">
+          <div class="ps-num">01</div>
+          <div class="ps-icon">❓</div>
+          <div class="ps-title">Define Problem</div>
+          <div class="ps-desc">Set clear objectives and KPIs before touching any data.</div>
+        </div>
+        <div class="process-arrow">→</div>
+        <div class="process-step" data-step="2">
+          <div class="ps-num">02</div>
+          <div class="ps-icon">🗄️</div>
+          <div class="ps-title">Collect Data</div>
+          <div class="ps-desc">Gather data from databases, APIs, surveys, or web scraping.</div>
+        </div>
+        <div class="process-arrow">→</div>
+        <div class="process-step" data-step="3">
+          <div class="ps-num">03</div>
+          <div class="ps-icon">🧹</div>
+          <div class="ps-title">Clean Data</div>
+          <div class="ps-desc">Handle missing values, duplicates, and outliers.</div>
+        </div>
+        <div class="process-arrow">→</div>
+        <div class="process-step" data-step="4">
+          <div class="ps-num">04</div>
+          <div class="ps-icon">🔬</div>
+          <div class="ps-title">Analyse</div>
+          <div class="ps-desc">Apply statistical methods and explore patterns.</div>
+        </div>
+        <div class="process-arrow">→</div>
+        <div class="process-step" data-step="5">
+          <div class="ps-num">05</div>
+          <div class="ps-icon">📈</div>
+          <div class="ps-title">Visualise</div>
+          <div class="ps-desc">Create charts, dashboards, and storytelling visuals.</div>
+        </div>
+        <div class="process-arrow">→</div>
+        <div class="process-step" data-step="6">
+          <div class="ps-num">06</div>
+          <div class="ps-icon">💡</div>
+          <div class="ps-title">Insights</div>
+          <div class="ps-desc">Present findings and recommend data-driven actions.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── ROADMAP ── -->
+<section class="section section-dark" id="roadmap">
+  <div class="container">
+    <div class="section-label">Chapter 02</div>
+    <h2 class="section-title">Full Learning Roadmap</h2>
+    <p class="section-desc">Follow this structured path from beginner to job-ready data analyst.</p>
+
+    <div class="roadmap-timeline">
+
+      <div class="rm-phase" data-aos>
+        <div class="rm-phase-header">
+          <div class="rm-phase-badge">Phase 1</div>
+          <h3>Foundations <span class="rm-duration">4–6 weeks</span></h3>
+        </div>
+        <div class="rm-items">
+          <div class="rm-item completed"><span class="rm-check">✓</span>Basic Excel / Google Sheets</div>
+          <div class="rm-item completed"><span class="rm-check">✓</span>Introduction to Statistics</div>
+          <div class="rm-item completed"><span class="rm-check">✓</span>Data types & structures</div>
+          <div class="rm-item"><span class="rm-dot"></span>Python Basics (variables, loops, functions)</div>
+          <div class="rm-item"><span class="rm-dot"></span>Introduction to SQL</div>
+        </div>
+      </div>
+
+      <div class="rm-connector"><div class="rm-line"></div></div>
+
+      <div class="rm-phase" data-aos>
+        <div class="rm-phase-header">
+          <div class="rm-phase-badge" style="background:#f59e0b">Phase 2</div>
+          <h3>Core Analytics <span class="rm-duration">6–8 weeks</span></h3>
+        </div>
+        <div class="rm-items">
+          <div class="rm-item"><span class="rm-dot"></span>Python Libraries: Pandas, NumPy</div>
+          <div class="rm-item"><span class="rm-dot"></span>Advanced SQL (JOINs, CTEs, Window Functions)</div>
+          <div class="rm-item"><span class="rm-dot"></span>Data Cleaning Techniques</div>
+          <div class="rm-item"><span class="rm-dot"></span>Exploratory Data Analysis (EDA)</div>
+          <div class="rm-item"><span class="rm-dot"></span>Statistics: Probability, Hypothesis Testing</div>
+        </div>
+      </div>
+
+      <div class="rm-connector"><div class="rm-line"></div></div>
+
+      <div class="rm-phase" data-aos>
+        <div class="rm-phase-header">
+          <div class="rm-phase-badge" style="background:#8b5cf6">Phase 3</div>
+          <h3>Visualisation & BI Tools <span class="rm-duration">4–6 weeks</span></h3>
+        </div>
+        <div class="rm-items">
+          <div class="rm-item"><span class="rm-dot"></span>Matplotlib & Seaborn (Python)</div>
+          <div class="rm-item"><span class="rm-dot"></span>Tableau — Dashboards & Stories</div>
+          <div class="rm-item"><span class="rm-dot"></span>Power BI — Reports & DAX</div>
+          <div class="rm-item"><span class="rm-dot"></span>Data storytelling principles</div>
+        </div>
+      </div>
+
+      <div class="rm-connector"><div class="rm-line"></div></div>
+
+      <div class="rm-phase" data-aos>
+        <div class="rm-phase-header">
+          <div class="rm-phase-badge" style="background:#10b981">Phase 4</div>
+          <h3>Advanced & Projects <span class="rm-duration">6–8 weeks</span></h3>
+        </div>
+        <div class="rm-items">
+          <div class="rm-item"><span class="rm-dot"></span>Introduction to Machine Learning</div>
+          <div class="rm-item"><span class="rm-dot"></span>A/B Testing & Experimentation</div>
+          <div class="rm-item"><span class="rm-dot"></span>Big Data tools (Spark basics)</div>
+          <div class="rm-item"><span class="rm-dot"></span>Portfolio projects (3 case studies)</div>
+          <div class="rm-item"><span class="rm-dot"></span>Job search & interview preparation</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── SKILLS ── -->
+<section class="section" id="skills">
+  <div class="container">
+    <div class="section-label">Chapter 03</div>
+    <h2 class="section-title">Core Skills</h2>
+    <p class="section-desc">Every skill a data analyst needs — with proficiency benchmarks and resources.</p>
+    <div class="skills-grid" id="skillsGrid">
+      <!-- filled by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- ── TUTORIALS ── -->
+<section class="section section-dark" id="tutorials">
+  <div class="container">
+    <div class="section-label">Chapter 04</div>
+    <h2 class="section-title">Tutorials</h2>
+    <p class="section-desc">Step-by-step guided lessons for every topic. Click any card to expand.</p>
+    <div class="tutorial-tabs" id="tutorialTabs">
+      <button class="ttab active" data-tab="python">Python</button>
+      <button class="ttab" data-tab="sql">SQL</button>
+      <button class="ttab" data-tab="statistics">Statistics</button>
+      <button class="ttab" data-tab="cleaning">Data Cleaning</button>
+      <button class="ttab" data-tab="visualization">Visualization</button>
+      <button class="ttab" data-tab="tableau">Tableau</button>
+      <button class="ttab" data-tab="powerbi">Power BI</button>
+    </div>
+    <div class="tutorial-content" id="tutorialContent">
+      <!-- filled by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- ── TOOLS ── -->
+<section class="section" id="tools">
+  <div class="container">
+    <div class="section-label">Chapter 05</div>
+    <h2 class="section-title">Tools of the Trade</h2>
+    <p class="section-desc">Deep-dives into the most used tools in data analytics industry.</p>
+    <div class="tools-grid" id="toolsGrid">
+      <!-- filled by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- ── QUIZ SECTION ── -->
+<section class="section section-dark" id="quiz">
+  <div class="container quiz-container">
+    <div class="section-label">Test Yourself</div>
+    <h2 class="section-title">Quick Knowledge Check</h2>
+    <p class="section-desc">Test your understanding of data analytics fundamentals.</p>
+    <div class="quiz-box" id="quizBox">
+      <!-- filled by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">DataCraft<span>.</span></div>
+        <p>Your complete guide to becoming a Data Analyst — from basics to job-ready.</p>
+      </div>
+      <div class="footer-links-group">
+        <h4>Learn</h4>
+        <ul>
+          <li><a href="#about">What is DA?</a></li>
+          <li><a href="#roadmap">Roadmap</a></li>
+          <li><a href="#tutorials">Tutorials</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-group">
+        <h4>Skills</h4>
+        <ul>
+          <li><a href="#tutorials">Python</a></li>
+          <li><a href="#tutorials">SQL</a></li>
+          <li><a href="#tutorials">Power BI</a></li>
+          <li><a href="#tutorials">Tableau</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 DataCraft Academy. Built for learners, by learners.</span>
+      <span class="footer-made">Made with 📊 & ☕</span>
+    </div>
+  </div>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal" id="modal">
+    <button class="modal-close" id="modalClose">✕</button>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
